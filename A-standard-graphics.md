@@ -1,1 +1,1 @@
-One of my favorite things about Unix is standard streams.
+One of my favorite things about Unix is standard streams - particularly standard output.
